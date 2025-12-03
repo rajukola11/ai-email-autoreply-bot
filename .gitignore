@@ -1,0 +1,12 @@
+# Python venv
+myenv/
+venv/
+
+# Credentials & secrets
+.env
+*.json
+credentials.json
+token.json
+
+# Log files
+*.log
